@@ -3,9 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Julien Payet — Sexothérapie à Albi</title>
-<meta name="description" content="Sexothérapie à Albi. Séances individuelles et séances de couple, prise en charge rapide, écoute confidentielle.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Julien Payet — Sexothérapeute & Thérapeute de couple à Albi</title>
+<meta name="description" content="Thérapeute de couple et sexothérapeute à Albi. Séances individuelles et de couple, ateliers, groupes de parole. Prise en charge rapide, écoute confidentielle.">
+<link rel="canonical" href="https://julienpayetsexologie.com/">
+<meta property="og:title" content="Julien Payet — Sexothérapeute & Thérapeute de couple à Albi">
+<meta property="og:description" content="Séances individuelles et de couple, ateliers, groupes de parole — cabinet à Albi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://julienpayetsexologie.com/"><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,72,400;0,72,500;1,72,400;0,144,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -30,6 +34,7 @@
     html{scroll-behavior:auto;}
     *{animation:none !important; transition:none !important;}
   }
+  html{overflow-x:hidden;}
   body{
     margin:0;
     background:var(--bg);
@@ -37,6 +42,7 @@
     font-family:var(--font-texte);
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
   }
   h1,h2,h3{
     font-family:var(--font-titre);
@@ -87,16 +93,23 @@
     .navlinks.ouvert{display:flex;}
     .navlinks li{width:100%; padding:10px 0; border-bottom:1px solid var(--line);}
     .navlinks li:last-child{border-bottom:none;}
-    .nav-burger{display:flex;}
+    .nav-burger{display:flex; flex-shrink:0;}
+    .logo{font-size:1.05rem; flex-shrink:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+    .nav-droite{gap:8px; flex-shrink:0;}
+  }
+  @media (max-width:420px){
+    .navphone{padding:0; width:38px; height:38px; display:flex; align-items:center; justify-content:center; font-size:0; border-radius:50%;}
+    .navphone::before{content:"📞"; font-size:1rem;}
   }
 
   /* ---------- Bandes latérales de cadrage ---------- */
   .bande-cadre{
-    position:fixed; top:0; bottom:0; width:8px; background:var(--accent);
+    position:fixed; top:0; bottom:0; width:2px; background:var(--accent);
     z-index:9999; pointer-events:none;
   }
-  .bande-gauche{left:0;}
-  .bande-droite{right:0;}
+  .bande-gauche{left:5cm;}
+  .bande-droite{right:5cm;}
+  @media (max-width:780px){ .bande-cadre{display:none;} }
 
   /* ---------- SECTIONS PLEINE LARGEUR (le rythme de blocs) ---------- */
   .block{padding:88px 0;}
@@ -231,6 +244,26 @@
   footer a:hover{color:var(--accent);}
   .copyright{margin-top:44px; font-size:0.8rem; color:var(--ink-soft);}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Julien Payet — Sexothérapie",
+  "description": "Sexothérapeute et thérapeute de couple à Albi. Séances individuelles, séances de couple, ateliers et groupes de parole.",
+  "url": "https://julienpayetsexologie.com/",
+  "telephone": "+33662648890",
+  "email": "payet.julien.msh@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "74 rue de Jarlard",
+    "postalCode": "81000",
+    "addressLocality": "Albi",
+    "addressCountry": "FR"
+  },
+  "areaServed": "Albi",
+  "knowsAbout": ["Sexothérapie", "Thérapie de couple", "Thérapie individuelle", "Relaxation guidée"]
+}
+</script>
 </head>
 <body>
 
@@ -270,7 +303,7 @@
 <main>
   <section class="wrap hero block-light" style="padding:120px 0 96px;">
     <div class="hero-inner">
-      <span class="eyebrow" data-text="hero_eyebrow">Sexothérapie — Albi</span>
+      <span class="eyebrow" data-text="hero_eyebrow">Sexothérapeute & thérapeute de couple — Albi</span>
       <h1 data-text="hero_title">Ce dont on ne parle pas est souvent ce qui pèse le plus.</h1>
       <p class="lede" data-text="hero_lede">J'accompagne, en séance individuelle ou en séance de couple, les questions, les blocages et les silences qui touchent à l'intimité et à la vie relationnelle.</p>
       <div class="cta-row">
