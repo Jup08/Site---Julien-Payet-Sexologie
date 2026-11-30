@@ -62,10 +62,10 @@
 </head>
 <body>
 
-<div id="ecran-cle">
+<div id="ecran-">
   <h1>Agenda — accès privé</h1>
-  <p>Entrez votre clé pour afficher le calendrier.</p>
-  <input type="password" id="champ-cle" placeholder="Votre clé secrète" autocomplete="off">
+  <p>Entrez votre  pour afficher le calendrier.</p>
+  <input type="password" id="champ-" placeholder="Votre  secrète" autocomplete="off">
   <br>
   <button id="btn-connexion">Afficher l'agenda</button>
   <p class="erreur" id="msg-erreur"></p>
@@ -101,7 +101,7 @@ const HEURE_DEBUT_GRILLE = 8;   // 8h du matin
 const HEURE_FIN_GRILLE = 21;    // 21h
 const JOURS_LABELS = ["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
 
-let cleAdmin = "236308";
+let cleAdmin = "";
 let debutSemaineCourante = null; // "JJ/MM/AAAA" du lundi affiché
 
 function lundiDeCetteSemaine() {
