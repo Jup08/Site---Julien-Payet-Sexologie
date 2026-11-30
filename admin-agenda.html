@@ -10,7 +10,7 @@
 <style>
   :root{
     --bg:#FAF6EF; --ink:#3A2E22; --ink-soft:#7A6F5F; --accent:#2C3C33; --line:#E1D8C5;
-    --c-indiv:#1baf7a; --c-couple:#4a3aa7; --c-atelier:#c0392b; --c-blocage:#2a78d6;
+    --c-indiv:#1baf7a; --c-couple:#4a3aa7; --c-blocage:#2a78d6;
   }
   *{box-sizing:border-box;}
   body{margin:0; background:var(--bg); color:var(--ink); font-family:'Public Sans', sans-serif;}
@@ -55,17 +55,16 @@
   .evenement strong{display:block; font-size:0.74rem;}
   .evenement.indiv{background:var(--c-indiv);}
   .evenement.couple{background:var(--c-couple);}
-  .evenement.atelier{background:var(--c-atelier);}
   .evenement.blocage{background:var(--c-blocage);}
   .creneaux-msg{color:var(--ink-soft); padding:20px;}
 </style>
 </head>
 <body>
 
-<div id="ecran-">
+<div id="ecran-cle">
   <h1>Agenda — accès privé</h1>
-  <p>Entrez votre  pour afficher le calendrier.</p>
-  <input type="password" id="champ-" placeholder="Votre  secrète" autocomplete="off">
+  <p>Entrez votre clé pour afficher le calendrier.</p>
+  <input type="password" id="champ-cle" placeholder="Votre clé secrète" autocomplete="off">
   <br>
   <button id="btn-connexion">Afficher l'agenda</button>
   <p class="erreur" id="msg-erreur"></p>
@@ -78,7 +77,6 @@
       <div class="legende">
         <span><i style="background:var(--c-indiv)"></i>Individuelle / relaxation</span>
         <span><i style="background:var(--c-couple)"></i>Couple</span>
-        <span><i style="background:var(--c-atelier)"></i>Atelier</span>
         <span><i style="background:var(--c-blocage)"></i>Créneau réservé (perso)</span>
       </div>
     </div>
@@ -94,7 +92,7 @@
 </div>
 
 <script>
-// MODIFIEZ ICI : la MÊME URL d'application web que celle utilisée dans ateliers.html et index.html
+// MODIFIEZ ICI : la MÊME URL d'application web que celle utilisée dans index.html
 const URL_AGENDA = "https://script.google.com/macros/s/AKfycbwIKpcz0DVM_30BEzXs9sGElwJsznyPgZtDk7JXrM7YRXn2dMqLe3_3845vE0kXNNPVgQ/exec";
 
 const HEURE_DEBUT_GRILLE = 8;   // 8h du matin
@@ -218,10 +216,6 @@ function afficherGrille(data) {
     colonnesJour[idxJour].appendChild(bloc);
   }
 
-  data.creneaux.forEach(c => {
-    ajouterBloc(c.date, c.heure, c.duree, 'atelier',
-      `<strong>${c.intitule}</strong>${c.reservees}/${c.capacite} inscrit(s)`);
-  });
   data.reservationsLibres.forEach(r => {
     const classe = r.type === 'couple' ? 'couple' : 'indiv'; // approfondissement colorée comme individuelle
     ajouterBloc(r.date, r.heure, r.dureeMinutes, classe, `<strong>${r.titre}</strong>`);
@@ -230,7 +224,7 @@ function afficherGrille(data) {
     ajouterBloc(b.date, b.heure, b.dureeMinutes, 'blocage', `<strong>Créneau réservé</strong>`);
   });
 
-  if (!data.creneaux.length && !data.reservationsLibres.length && !data.blocages.length) {
+  if (!data.reservationsLibres.length && !data.blocages.length) {
     const vide = document.createElement('p');
     vide.className = 'creneaux-msg';
     vide.textContent = "Rien de programmé cette semaine.";

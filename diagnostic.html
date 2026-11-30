@@ -122,7 +122,7 @@ function afficher(d) {
     html += carte("Aperçu des plages ouvertes (calcul brut)", true,
       `<p style="font-size:0.85rem; margin-bottom:6px;"><strong>Libres :</strong></p>
        <pre>${JSON.stringify(d.apercuLibresProchains7Jours, null, 2)}</pre>
-       <p style="font-size:0.85rem; margin-bottom:6px;"><strong>Sous réserve (bloqué par un atelier) :</strong></p>
+       <p style="font-size:0.85rem; margin-bottom:6px;"><strong>Sous réserve :</strong></p>
        <pre>${JSON.stringify(d.apercuSousReserveProchains7Jours, null, 2)}</pre>`);
   } else {
     html += carte("Calcul des plages ouvertes", false, `<p class="msg-erreur">${(d.calculPlagesOuvertes||{}).erreur || 'Inconnu'}</p>`);

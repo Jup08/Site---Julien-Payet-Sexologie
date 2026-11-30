@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Julien Payet — Sexothérapeute & Thérapeute de couple à Albi</title>
-<meta name="description" content="Thérapeute de couple et sexothérapeute à Albi. Séances individuelles et de couple, ateliers, groupes de parole. Prise en charge rapide, écoute confidentielle.">
+<meta name="description" content="Thérapeute de couple et sexothérapeute à Albi. Séances individuelles et de couple, relaxation guidée. Prise en charge rapide, écoute confidentielle.">
 <link rel="canonical" href="https://julienpayetsexologie.com/">
 <meta property="og:title" content="Julien Payet — Sexothérapeute & Thérapeute de couple à Albi">
-<meta property="og:description" content="Séances individuelles et de couple, ateliers, groupes de parole — cabinet à Albi.">
+<meta property="og:description" content="Séances individuelles et de couple, relaxation guidée — cabinet à Albi.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://julienpayetsexologie.com/"><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -273,7 +273,7 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Julien Payet — Sexothérapie",
-  "description": "Sexothérapeute et thérapeute de couple à Albi. Séances individuelles, séances de couple, ateliers et groupes de parole.",
+  "description": "Sexothérapeute et thérapeute de couple à Albi. Séances individuelles, séances de couple et relaxation guidée.",
   "url": "https://julienpayetsexologie.com/",
   "telephone": "+33662648890",
   "email": "payet.julien.msh@gmail.com",
@@ -300,7 +300,7 @@
     <a href="#" class="logo">Julien Payet</a>
     <ul class="navlinks" id="navlinks">
       <li><a href="#parcours">Séances</a></li>
-      <li><a href="ateliers.html">Ateliers</a></li>
+      <li><a href="visio.html">Visio</a></li>
       <li><a href="#qui">Qui suis-je</a></li>
       <li><a href="#modalites">Modalités</a></li>
       <li><a href="pro.html">Professionnels</a></li>
@@ -357,10 +357,10 @@
           <a href="#reserver-en-ligne">Voir la séance individuelle →</a>
         </div>
         <div class="card">
-          <span class="dur">Ateliers · petit groupe</span>
+          <span class="dur">Relaxation · 1h ou 2h</span>
           <h3>D'abord besoin de souffler</h3>
-          <p>Relaxation et méditation guidée en petit groupe&nbsp;: une heure pour relâcher la pression et se reconnecter à soi.</p>
-          <a href="ateliers.html">Voir les prochains ateliers →</a>
+          <p>Relaxation et méditation guidée, sur le thème de votre choix&nbsp;: 40&nbsp;€ pour 1h, 70&nbsp;€ pour 2h.</p>
+          <a href="#reserver-en-ligne">Réserver un créneau →</a>
         </div>
       </div>
     </div>
@@ -391,26 +391,6 @@
     </div>
   </section>
 
-  <section class="block block-light">
-    <div class="wrap">
-      <span class="eyebrow">Deux façons de consulter</span>
-      <h2>Séance individuelle ou séance de couple</h2>
-      <div class="cards">
-        <div class="card" id="individuel">
-          <span class="dur">Séance individuelle · 1h</span>
-          <h3 data-text="individuel_title">En solo</h3>
-          <p data-text="individuel_text">Pour les questions, blocages ou douleurs qui vous concernent personnellement, indépendamment de votre situation relationnelle actuelle.</p>
-        </div>
-        <div class="card" id="couple">
-          <span class="dur">Séance de couple · 1h</span>
-          <h3 data-text="couple_title">En couple</h3>
-          <p data-text="couple_text">Pour ce qui se joue à deux : désaccords de désir, silences installés, retentissement d'un événement de vie sur l'intimité partagée.</p>
-        </div>
-      </div>
-      <p style="margin-top:18px; font-size:0.92rem; color:var(--ink-soft);">Vous préférez appeler&nbsp;? <a data-tel="phone" data-text="phone" href="tel:0662648890">06 62 64 88 90</a></p>
-    </div>
-  </section>
-
   <!-- ================= RÉSERVATION EN LIGNE ================= -->
   <section class="block block-sand" id="reserver-en-ligne">
     <div class="wrap">
@@ -434,7 +414,7 @@
   </section>
 
   <script>
-  // MODIFIEZ ICI : la MÊME URL que celle utilisée dans ateliers.html
+  // MODIFIEZ ICI : l’URL de l’application web de réservation
   const URL_AGENDA = "https://script.google.com/macros/s/AKfycbwIKpcz0DVM_30BEzXs9sGElwJsznyPgZtDk7JXrM7YRXn2dMqLe3_3845vE0kXNNPVgQ/exec";
   const CAL_HEURE_DEBUT = 8, CAL_HEURE_FIN = 21;
   const CAL_JOURS = ["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
@@ -563,7 +543,7 @@
       });
     });
 
-    // Créneaux pris par un atelier : affichés, non cliquables
+    // Créneaux sous réserve : affichés, non cliquables
     const sousReserve = (calCache || {}).sousReserve || {};
     joursDates.forEach((dateStr, idxJour) => {
       const heures = sousReserve[dateStr] || [];
@@ -622,11 +602,18 @@
       <p style="font-size:0.88rem; font-weight:600; margin:0 0 8px;">Quel type de séance ?</p>
       <div class="cal-type-choix">${boutonsType}</div>
       <input type="hidden" name="type" required>
+      <p style="font-size:0.88rem; font-weight:600; margin:0;">Au cabinet ou en visio ?</p>
+      <div style="display:flex; flex-wrap:wrap; gap:18px;">
+        <label style="display:flex; gap:6px; align-items:center;"><input type="radio" name="modalite" value="cabinet" required>Au cabinet</label>
+        ${calDureeChoisie === 60 ? '<label style="display:flex; gap:6px; align-items:center;"><input type="radio" name="modalite" value="visio"><span>En visio (<a href="visio.html" target="_blank" rel="noopener">comment ça se passe</a>)</span></label>' : ''}
+      </div>
       <input type="text" name="siteWeb" style="display:none" tabindex="-1" autocomplete="off">
       <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
       <label>Email<input type="email" name="email" required autocomplete="email"></label>
       <label>Téléphone (facultatif)<input type="tel" name="telephone" autocomplete="tel"></label>
       <label>Thème souhaité (facultatif — pour la relaxation/méditation)<input type="text" name="theme" autocomplete="off" placeholder="ex. sommeil, confiance en soi, gestion du stress…"></label>
+      <p style="font-size:0.8rem; margin:0;">Merci de ne pas indiquer d'information de santé ou de vie intime dans ce formulaire.</p>
+      <label style="display:flex; gap:8px; align-items:flex-start; font-weight:500;"><input type="checkbox" name="accord" required style="margin-top:5px;"><span>J'accepte que ces informations, dont le type et le mode de séance, soient utilisées pour gérer mon rendez-vous (<a href="confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>).</span></label>
       <button class="btn btn-primary" type="submit">Confirmer la réservation</button>
       <p class="creneau-form-msg"></p>
     `;
@@ -648,7 +635,9 @@
       }
       msgEl.textContent = "Envoi en cours…";
       const data = {
-        mode: 'libre', date, heure, type: form.type.value, theme: form.theme.value,
+        mode: 'libre', date, heure, type: form.type.value, modalite: form.modalite.value,
+        // Le mode est aussi écrit au début du thème, pour apparaître sans modifier le script de réservation
+        theme: (form.modalite.value === 'visio' ? '[VISIO] ' : '[CABINET] ') + form.theme.value,
         nom: form.nom.value, email: form.email.value,
         telephone: form.telephone.value, siteWeb: form.siteWeb.value
       };
@@ -697,7 +686,7 @@
       <h2>Comment se déroule une séance</h2>
       <ul class="deroule-list" data-list="deroulement_steps">
         <li><span class="k">1er échange</span><span class="v">Par téléphone ou en cabinet, pour poser le cadre et clarifier votre demande.</span></li>
-        <li><span class="k">Les séances</span><span class="v">Une heure, à un rythme adapté à votre situation — il n'y a pas de protocole imposé.</span></li>
+        <li><span class="k">Les séances</span><span class="v">Une heure, à un rythme adapté à votre situation. Un parcours structuré peut vous être proposé, jamais imposé.</span></li>
         <li><span class="k">Confidentialité</span><span class="v">Rien de ce qui est échangé n'est partagé, y compris avec un médecin orienteur, sans votre accord explicite.</span></li>
       </ul>
     </div>
@@ -718,6 +707,7 @@
         <li><span class="k">Individuel</span><span class="v" data-text="mod_tarif_individuel">60€ — séance individuelle (1h)</span></li>
         <li><span class="k">Couple</span><span class="v" data-text="mod_tarif_couple">80€ — séance de couple (1h)</span></li>
         <li><span class="k">Relaxation guidée</span><span class="v" data-text="mod_tarif_relaxation">40€ (1h) ou 70€ (2h) — thème au choix</span></li>
+        <li><span class="k">Visio</span><span class="v">Séances d’une heure possibles à distance : choisissez « En visio » à la réservation. <a href="visio.html">Comment ça se passe</a></span></li>
         <li><span class="k">Lieu</span><span class="v" data-text="mod_lieu">74 rue de Jarlard, 81000 Albi</span></li>
         <li><span class="k">Délai</span><span class="v" data-text="mod_delai">Prise en charge rapide, sans liste d'attente longue</span></li>
         <li><span class="k">Contact</span><span class="v"><a data-tel="phone" data-text="phone" href="tel:0662648890">06 62 64 88 90</a> — <a data-mail="email" data-text="email" href="mailto:payet.julien.msh@gmail.com">payet.julien.msh@gmail.com</a></span></li>
@@ -752,11 +742,10 @@
     <div>
       <h4>Navigation</h4>
       <p><a href="#parcours">Séances</a></p>
-      <p><a href="ateliers.html">Ateliers</a></p>
       <p><a href="pro.html">Professionnels de santé</a></p>
     </div>
   </div>
-  <div class="wrap copyright">© 2026 Julien Payet Sexologie</div>
+  <div class="wrap copyright">© 2026 Julien Payet Sexologie · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></div>
 </footer>
 
 <script src="assets/cms.js"></script>

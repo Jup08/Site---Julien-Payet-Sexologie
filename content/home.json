@@ -14,16 +14,21 @@
   ],
   "qui_title": "Praticien en sexologie, formé à l'écoute",
   "qui_text": "Après plusieurs années d'études en psychologie, je me suis spécialisé en sexologie pour accompagner ce qui touche à l'intime avec la même rigueur que le reste d'un parcours de soin. Mon rôle n'est pas de juger ce que vous vivez, mais de vous aider à en comprendre les causes et à retrouver un vécu plus apaisé — physique, émotionnel et relationnel.",
-  "individuel_title": "En solo",
-  "individuel_text": "Pour les questions, blocages ou douleurs qui vous concernent personnellement, indépendamment de votre situation relationnelle actuelle.",
-  "couple_title": "En couple",
-  "couple_text": "Pour ce qui se joue à deux : désaccords de désir, silences installés, retentissement d'un événement de vie sur l'intimité partagée.",
   "approfondissement_title": "Aller plus loin",
   "approfondissement_text": "Pour les moments où une heure ne suffit pas : un travail guidé en visualisation, avec le temps nécessaire pour aller chercher ce qui doit être exploré en profondeur, puis pour revenir et intégrer.",
   "deroulement_steps": [
-    { "label": "1er échange", "text": "Par téléphone ou en cabinet, pour poser le cadre et clarifier votre demande." },
-    { "label": "Les séances", "text": "Une heure, à un rythme adapté à votre situation — il n'y a pas de protocole imposé." },
-    { "label": "Confidentialité", "text": "Rien de ce qui est échangé n'est partagé, y compris avec un médecin orienteur, sans votre accord explicite." }
+    {
+      "label": "1er échange",
+      "text": "Par téléphone ou en cabinet, pour poser le cadre et clarifier votre demande."
+    },
+    {
+      "label": "Les séances",
+      "text": "Une heure, à un rythme adapté à votre situation. Un parcours structuré peut vous être proposé, jamais imposé."
+    },
+    {
+      "label": "Confidentialité",
+      "text": "Rien de ce qui est échangé n'est partagé, y compris avec un médecin orienteur, sans votre accord explicite."
+    }
   ],
   "banner_title": "Vous n'avez pas à avoir les mots justes pour venir.",
   "banner_text": "C'est souvent en en parlant, simplement, que les choses commencent à se clarifier.",
